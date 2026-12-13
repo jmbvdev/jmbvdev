@@ -1,73 +1,24 @@
-<img src="./banner.gif" alt="juanm"/>
+# Juan Manuel Blanco
 
-<h1>¡Hola! Soy Juan Manuel Blanco 👨🏻‍💻🙋🏻</h1>
+**Frontend Developer · React & TypeScript · Barcelona, Spain**
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" margin="0 0 50px 0" alt="Computador iuriCode">
+[Portfolio in English](https://jmbv.netlify.app/en) · [Portafolio en español](https://jmbv.netlify.app/es) · [LinkedIn](https://www.linkedin.com/in/jmbv-dev/) · [Email](mailto:jmbv.dev@gmail.com)
 
-<p align="left">
-  🦄 Lenguajes: 
+I lead the frontend team at **Intek Medical**, where I build web portals for clinic administrators, distributors and account management. I work with Design and Product on implementation priorities, maintain shared UI components in a monorepo and review changes for accessibility and responsive behaviour.
 
-</p>
-<p align="left">
- 
-   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript" />
-  </a>
-</p>
-<p align="left">
-  💻 Back End: 
+## Selected work
 
-</p>
-<p align="left">
- 
-   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,expressjs,postgres,firebase" />
-       <img height=50 src="https://www.svgrepo.com/show/354333/sequelize.svg"/><img height=50 
-  </a>
-</p>
-<p align="left">
-  🖥️ Front End: 
+- **[Clinic, distributor and account portals](https://jmbv.netlify.app/en/projects/shared-components)** — Responsive dashboards, connected equipment metrics, interfaces that reflect user permissions and shared components documented in Storybook.
+- **[Photo search at Barrel](https://jmbv.netlify.app/en/projects/photo-search)** — A responsive interface for finding photos through facial recognition, with API caching, automated tests and deployments across Google Cloud environments.
+- **[Makro marketplace](https://jmbv.netlify.app/en/projects/makro-marketplace)** — Reusable Next.js components for shopping with home delivery and applying for consumer credit.
+- **[Calathea Market](https://github.com/jmbvdev/Proyecto-Final)** — A team project at Henry. I worked on the React storefront, contributed to the Node.js API and used Cloud Firestore for data and access rules.
 
-</p>
-<p align="left">
- 
-   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,redux,styledcomponents,bootstrap,sass" />
-  </a>
-</p>
+## Technical toolkit
 
+[![React, TypeScript, Next.js, Tailwind CSS, Redux, Vite, Docker, Google Cloud, Git and Figma](https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,redux,vite,docker,gcp,git,figma)](https://skillicons.dev)
 
-<p align="left">
-  💼 Otras tecnologías: 
-</p>
-<p align="left">
- 
-   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github" />
-      <img height=50 src="https://www.svgrepo.com/show/354202/postman-icon.svg"/><img height=50 
-      <img height=50 src="https://www.svgrepo.com/show/349532/trello.svg"/><img height=50 
-     <img height=50 src="https://cdn-icons-png.flaticon.com/512/5065/5065388.png"/><img height=50 
-      <img height=50 src="https://www.svgrepo.com/show/75896/psd.svg"/><img height=50  
-      <img height=50 src="https://www.svgrepo.com/show/349509/slack.svg"/><img height=50 
-                                                                                
-  </a>
-</p>
-
-<p align="left">
-  💌 Puedes contactarme aquí: ⤵️
-</p>
-
-<p align="left">
-  <a href="mailto:jmbv.dev@gmail.com" target="_BLANK" alt="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=LINK-DO-SEU-EMAIL" alt="leo013contreras@gmail.com | Mail" /></a>
-
-  <a href="https://www.linkedin.com/in/jmbv-dev/"  target="_BLANK" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" alt="@jmbvdev | Linkedin" /></a>
-
-  <a href="https://api.whatsapp.com/send?phone=59177031730"  target="_BLANK" alt="WhatsApp">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&labelColor=25d366&logo=whatsapp&logoColor=white&link=API-DO-SEU-WHATSAPP"/></a>
-</p>  
-
-
-
-
+- **Frontend:** React, TypeScript, JavaScript, Next.js, Vite, HTML, CSS, React Intl
+- **UI and data:** Tailwind CSS, Material UI, Storybook, Figma, Redux Toolkit, RTK Query, HTTP APIs
+- **Testing and quality:** Vitest, Playwright, Jest, Lighthouse
+- **Architecture and delivery:** pnpm, Turborepo, Git, Azure DevOps, Bitbucket Pipelines, Docker, Google Cloud
+- **Backend and databases:** Node.js, Express, Sequelize, PostgreSQL, MongoDB, Cloud Firestore
