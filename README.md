@@ -1,18 +1,32 @@
 # Juan Manuel Blanco
 
-**Frontend Software Engineer · React & TypeScript · Barcelona, Spain**
+**Frontend Software Engineer**<br>
+React & TypeScript · Barcelona,&nbsp;Spain
 
-[Portfolio in English](https://jmbv.netlify.app/en/) · [Portafolio en español](https://jmbv.netlify.app/es/) · [LinkedIn](https://www.linkedin.com/in/jmbv-dev/) · [Email](mailto:jmbv.dev@gmail.com)
+[Portfolio&nbsp;in&nbsp;English](https://jmbv.netlify.app/en/) · [Portafolio&nbsp;en&nbsp;español](https://jmbv.netlify.app/es/)<br>
+[LinkedIn](https://www.linkedin.com/in/jmbv-dev/)&nbsp;·&nbsp;[Email](mailto:jmbv.dev@gmail.com)
 
 I build web applications with React and TypeScript. My work spans frontend architecture, design systems and automated testing. In my personal projects, I integrate AI models into web apps, from recognizing clothing in photos to turning dictated notes into editable records.
 
 ## Personal projects
 
-| Project | What I built | Live demo |
-| --- | --- | --- |
-| [**Vesti.ai**](https://jmbv.netlify.app/en/projects/vesti) | A wardrobe planner that identifies garments in photos and suggests outfits. I used ONNX Runtime Web to run computer vision models in the browser so photos stay on the device. | [Try Vesti](https://vesti-ai.netlify.app/) |
-| [**Admisia.ai**](https://jmbv.netlify.app/en/projects/admisia) | A prototype for reviewing draft admissions records against the original notes. The local version uses Whisper for transcription and Qwen for field extraction. The public demo uses fictional examples. | [Try Admisia](https://admisia.netlify.app/) |
-| [**Honeymoon**](https://jmbv.netlify.app/en/projects/honeymoon) | A bilingual Next.js storefront with product variants, a persistent cart and a simulated checkout. I tested the shopping flow on desktop and mobile with Playwright. [Source code](https://github.com/jmbvdev/honeymoon) | [Browse the store](https://honeymoon-shop.netlify.app/) |
+### [Vesti.ai](https://jmbv.netlify.app/en/projects/vesti)
+
+A wardrobe planner that identifies garments in photos and suggests outfits. I used ONNX Runtime Web to run computer vision models in the browser so photos stay on the device.
+
+[Try Vesti](https://vesti-ai.netlify.app/)
+
+### [Admisia.ai](https://jmbv.netlify.app/en/projects/admisia)
+
+A prototype for reviewing draft admissions records against the original notes. The local version uses Whisper for transcription and Qwen for field extraction. The public demo uses fictional examples.
+
+[Try Admisia](https://admisia.netlify.app/)
+
+### [Honeymoon](https://jmbv.netlify.app/en/projects/honeymoon)
+
+A bilingual Next.js storefront with product variants, a persistent cart and a simulated checkout. I tested the shopping flow on desktop and mobile with Playwright.
+
+[Browse the store](https://honeymoon-shop.netlify.app/) · [Source code](https://github.com/jmbvdev/honeymoon)
 
 ## Selected professional work
 
@@ -21,15 +35,93 @@ I build web applications with React and TypeScript. My work spans frontend archi
 
 ## Technologies & tools
 
-| Technologies and practices |
-| :--- |
-| **Frontend**<br><kbd><img src="icons/react.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React</kbd> <kbd><img src="icons/next-js.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Next.js</kbd> <kbd><img src="icons/typescript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;TypeScript</kbd> <kbd><img src="icons/javascript.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;JavaScript</kbd> <kbd><img src="icons/html.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;HTML</kbd> <kbd><img src="icons/css.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;CSS</kbd> <kbd><img src="icons/react-intl.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;React&nbsp;Intl</kbd> |
-| **Components & design**<br><kbd><img src="icons/storybook.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Storybook</kbd> <kbd><img src="icons/tailwind-css.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Tailwind&nbsp;CSS</kbd> <kbd><img src="icons/material-ui.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Material&nbsp;UI</kbd> <kbd><img src="icons/bootstrap.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Bootstrap</kbd> <kbd><img src="icons/figma.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Figma</kbd> <kbd><img src="icons/adobe-xd.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Adobe&nbsp;XD</kbd> <kbd><img src="icons/fontsource.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Fontsource</kbd> |
-| **State & APIs**<br><kbd><img src="icons/redux-toolkit.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Redux&nbsp;Toolkit</kbd> <kbd><img src="icons/redux-toolkit.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;RTK&nbsp;Query</kbd> <kbd><img src="icons/tanstack-query.svg" title="React Query" width="16" height="16" align="absmiddle" alt="">&nbsp;TanStack&nbsp;Query</kbd> <kbd><img src="icons/zustand.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Zustand</kbd> <kbd><img src="icons/rest-apis.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;REST&nbsp;APIs</kbd> <kbd><img src="icons/zod.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Zod</kbd> |
-| **Applied AI**<br><kbd><img src="icons/onnx-runtime-web.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;ONNX&nbsp;Runtime&nbsp;Web</kbd> <kbd><img src="icons/segformer.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;SegFormer</kbd> <kbd><img src="icons/tinyclip.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;TinyCLIP</kbd> <kbd><img src="icons/whisper.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Whisper</kbd> <kbd><img src="icons/qwen.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Qwen</kbd> <kbd><img src="icons/whisper-cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;whisper.cpp</kbd> <kbd><img src="icons/llama-cpp.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;llama.cpp</kbd> <kbd><img src="icons/gradio.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Gradio</kbd> |
-| **Testing & accessibility**<br><kbd><img src="icons/playwright.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Playwright</kbd> <kbd><img src="icons/vitest.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Vitest</kbd> <kbd><img src="icons/jest.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Jest</kbd> <kbd><img src="icons/apache-jmeter.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Apache&nbsp;JMeter</kbd> <kbd><img src="icons/lighthouse.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Lighthouse</kbd> <kbd><img src="icons/visual-regression-testing.svg" title="Visual regression testing" width="16" height="16" align="absmiddle" alt="">&nbsp;Visual&nbsp;regression</kbd> |
-| **Build & code quality**<br><kbd><img src="icons/vite.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Vite</kbd> <kbd><img src="icons/pnpm.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;pnpm&nbsp;Workspaces</kbd> <kbd><img src="icons/turborepo.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Turborepo</kbd> <kbd><img src="icons/eslint.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;ESLint</kbd> <kbd><img src="icons/git.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Git</kbd> |
-| **CI/CD & cloud**<br><kbd><img src="icons/azure-devops.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Azure&nbsp;DevOps</kbd> <kbd><img src="icons/azure-devops.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Azure&nbsp;Pipelines</kbd> <kbd><img src="icons/bitbucket.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Bitbucket&nbsp;Pipelines</kbd> <kbd><img src="icons/docker.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Docker</kbd> <kbd><img src="icons/google-cloud.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Google&nbsp;Cloud</kbd> <kbd><img src="icons/netlify.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Netlify</kbd> |
-| **Storage & databases**<br><kbd><img src="icons/indexeddb.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;IndexedDB</kbd> <kbd><img src="icons/web-storage-api.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Web&nbsp;Storage&nbsp;API</kbd> <kbd><img src="icons/firestore.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Cloud&nbsp;Firestore</kbd> <kbd><img src="icons/postgresql.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;PostgreSQL</kbd> <kbd><img src="icons/mongodb.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;MongoDB</kbd> |
-| **Backend**<br><kbd><img src="icons/node-js.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Node.js</kbd> <kbd><img src="icons/express-js.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Express.js</kbd> <kbd><img src="icons/sequelize.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Sequelize</kbd> |
-| **Collaboration**<br><kbd><img src="icons/scrum.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Scrum</kbd> <kbd><img src="icons/event-storming.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Event&nbsp;Storming</kbd> <kbd><img src="icons/jira.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Jira</kbd> <kbd><img src="icons/slack.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Slack</kbd> <kbd><img src="icons/bitbucket.svg" width="16" height="16" align="absmiddle" alt="">&nbsp;Bitbucket</kbd> |
+<table>
+  <tr><td>
+    <strong>Frontend</strong><br>
+    <kbd><img src="icons/react.svg" width="16" height="16" align="absmiddle" alt="React icon">&nbsp;React</kbd>
+    <kbd><img src="icons/next-js.svg" width="16" height="16" align="absmiddle" alt="Next.js icon">&nbsp;Next.js</kbd>
+    <kbd><img src="icons/typescript.svg" width="16" height="16" align="absmiddle" alt="TypeScript icon">&nbsp;TypeScript</kbd>
+    <kbd><img src="icons/javascript.svg" width="16" height="16" align="absmiddle" alt="JavaScript icon">&nbsp;JavaScript</kbd>
+    <kbd><img src="icons/html.svg" width="16" height="16" align="absmiddle" alt="HTML icon">&nbsp;HTML</kbd>
+    <kbd><img src="icons/css.svg" width="16" height="16" align="absmiddle" alt="CSS icon">&nbsp;CSS</kbd>
+    <kbd><img src="icons/react-intl.svg" width="16" height="16" align="absmiddle" alt="React Intl icon">&nbsp;React&nbsp;Intl</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>Components & design</strong><br>
+    <kbd><img src="icons/storybook.svg" width="16" height="16" align="absmiddle" alt="Storybook icon">&nbsp;Storybook</kbd>
+    <kbd><img src="icons/tailwind-css.svg" width="16" height="16" align="absmiddle" alt="Tailwind CSS icon">&nbsp;Tailwind&nbsp;CSS</kbd>
+    <kbd><img src="icons/material-ui.svg" width="16" height="16" align="absmiddle" alt="Material UI icon">&nbsp;Material&nbsp;UI</kbd>
+    <kbd><img src="icons/bootstrap.svg" width="16" height="16" align="absmiddle" alt="Bootstrap icon">&nbsp;Bootstrap</kbd>
+    <kbd><img src="icons/figma.svg" width="16" height="16" align="absmiddle" alt="Figma icon">&nbsp;Figma</kbd>
+    <kbd><img src="icons/adobe-xd.svg" width="16" height="16" align="absmiddle" alt="Adobe XD icon">&nbsp;Adobe&nbsp;XD</kbd>
+    <kbd><img src="icons/fontsource.svg" width="16" height="16" align="absmiddle" alt="Fontsource icon">&nbsp;Fontsource</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>State & APIs</strong><br>
+    <kbd><img src="icons/redux-toolkit.svg" width="16" height="16" align="absmiddle" alt="Redux Toolkit icon">&nbsp;Redux&nbsp;Toolkit</kbd>
+    <kbd><img src="icons/redux-toolkit.svg" width="16" height="16" align="absmiddle" alt="RTK Query icon">&nbsp;RTK&nbsp;Query</kbd>
+    <kbd><img src="icons/tanstack-query.svg" width="16" height="16" align="absmiddle" alt="TanStack Query icon">&nbsp;TanStack&nbsp;Query</kbd>
+    <kbd><img src="icons/zustand.svg" width="16" height="16" align="absmiddle" alt="Zustand icon">&nbsp;Zustand</kbd>
+    <kbd><img src="icons/rest-apis.svg" width="16" height="16" align="absmiddle" alt="REST APIs icon">&nbsp;REST&nbsp;APIs</kbd>
+    <kbd><img src="icons/zod.svg" width="16" height="16" align="absmiddle" alt="Zod icon">&nbsp;Zod</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>Applied AI</strong><br>
+    <kbd><img src="icons/onnx-runtime-web.svg" width="16" height="16" align="absmiddle" alt="ONNX Runtime Web icon">&nbsp;ONNX&nbsp;Runtime&nbsp;Web</kbd>
+    <kbd><img src="icons/segformer.svg" width="16" height="16" align="absmiddle" alt="SegFormer icon">&nbsp;SegFormer</kbd>
+    <kbd><img src="icons/tinyclip.svg" width="16" height="16" align="absmiddle" alt="TinyCLIP icon">&nbsp;TinyCLIP</kbd>
+    <kbd><img src="icons/whisper.svg" width="16" height="16" align="absmiddle" alt="Whisper icon">&nbsp;Whisper</kbd>
+    <kbd><img src="icons/qwen.svg" width="16" height="16" align="absmiddle" alt="Qwen icon">&nbsp;Qwen</kbd>
+    <kbd><img src="icons/whisper-cpp.svg" width="16" height="16" align="absmiddle" alt="whisper.cpp icon">&nbsp;whisper.cpp</kbd>
+    <kbd><img src="icons/llama-cpp.svg" width="16" height="16" align="absmiddle" alt="llama.cpp icon">&nbsp;llama.cpp</kbd>
+    <kbd><img src="icons/gradio.svg" width="16" height="16" align="absmiddle" alt="Gradio icon">&nbsp;Gradio</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>Testing & accessibility</strong><br>
+    <kbd><img src="icons/playwright.svg" width="16" height="16" align="absmiddle" alt="Playwright icon">&nbsp;Playwright</kbd>
+    <kbd><img src="icons/vitest.svg" width="16" height="16" align="absmiddle" alt="Vitest icon">&nbsp;Vitest</kbd>
+    <kbd><img src="icons/jest.svg" width="16" height="16" align="absmiddle" alt="Jest icon">&nbsp;Jest</kbd>
+    <kbd><img src="icons/apache-jmeter.svg" width="16" height="16" align="absmiddle" alt="Apache JMeter icon">&nbsp;Apache&nbsp;JMeter</kbd>
+    <kbd><img src="icons/lighthouse.svg" width="16" height="16" align="absmiddle" alt="Lighthouse icon">&nbsp;Lighthouse</kbd>
+    <kbd><img src="icons/visual-regression-testing.svg" width="16" height="16" align="absmiddle" alt="Visual regression icon">&nbsp;Visual&nbsp;regression</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>Build & code quality</strong><br>
+    <kbd><img src="icons/vite.svg" width="16" height="16" align="absmiddle" alt="Vite icon">&nbsp;Vite</kbd>
+    <kbd><img src="icons/pnpm.svg" width="16" height="16" align="absmiddle" alt="pnpm Workspaces icon">&nbsp;pnpm&nbsp;Workspaces</kbd>
+    <kbd><img src="icons/turborepo.svg" width="16" height="16" align="absmiddle" alt="Turborepo icon">&nbsp;Turborepo</kbd>
+    <kbd><img src="icons/eslint.svg" width="16" height="16" align="absmiddle" alt="ESLint icon">&nbsp;ESLint</kbd>
+    <kbd><img src="icons/git.svg" width="16" height="16" align="absmiddle" alt="Git icon">&nbsp;Git</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>CI/CD & cloud</strong><br>
+    <kbd><img src="icons/azure-devops.svg" width="16" height="16" align="absmiddle" alt="Azure DevOps icon">&nbsp;Azure&nbsp;DevOps</kbd>
+    <kbd><img src="icons/azure-devops.svg" width="16" height="16" align="absmiddle" alt="Azure Pipelines icon">&nbsp;Azure&nbsp;Pipelines</kbd>
+    <kbd><img src="icons/bitbucket.svg" width="16" height="16" align="absmiddle" alt="Bitbucket Pipelines icon">&nbsp;Bitbucket&nbsp;Pipelines</kbd>
+    <kbd><img src="icons/docker.svg" width="16" height="16" align="absmiddle" alt="Docker icon">&nbsp;Docker</kbd>
+    <kbd><img src="icons/google-cloud.svg" width="16" height="16" align="absmiddle" alt="Google Cloud icon">&nbsp;Google&nbsp;Cloud</kbd>
+    <kbd><img src="icons/netlify.svg" width="16" height="16" align="absmiddle" alt="Netlify icon">&nbsp;Netlify</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>Storage & databases</strong><br>
+    <kbd><img src="icons/indexeddb.svg" width="16" height="16" align="absmiddle" alt="IndexedDB icon">&nbsp;IndexedDB</kbd>
+    <kbd><img src="icons/web-storage-api.svg" width="16" height="16" align="absmiddle" alt="Web Storage API icon">&nbsp;Web&nbsp;Storage&nbsp;API</kbd>
+    <kbd><img src="icons/firestore.svg" width="16" height="16" align="absmiddle" alt="Cloud Firestore icon">&nbsp;Cloud&nbsp;Firestore</kbd>
+    <kbd><img src="icons/postgresql.svg" width="16" height="16" align="absmiddle" alt="PostgreSQL icon">&nbsp;PostgreSQL</kbd>
+    <kbd><img src="icons/mongodb.svg" width="16" height="16" align="absmiddle" alt="MongoDB icon">&nbsp;MongoDB</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>Backend</strong><br>
+    <kbd><img src="icons/node-js.svg" width="16" height="16" align="absmiddle" alt="Node.js icon">&nbsp;Node.js</kbd>
+    <kbd><img src="icons/express-js.svg" width="16" height="16" align="absmiddle" alt="Express.js icon">&nbsp;Express.js</kbd>
+    <kbd><img src="icons/sequelize.svg" width="16" height="16" align="absmiddle" alt="Sequelize icon">&nbsp;Sequelize</kbd>
+  </td></tr>
+  <tr><td>
+    <strong>Collaboration</strong><br>
+    <kbd><img src="icons/scrum.svg" width="16" height="16" align="absmiddle" alt="Scrum icon">&nbsp;Scrum</kbd>
+    <kbd><img src="icons/event-storming.svg" width="16" height="16" align="absmiddle" alt="Event Storming icon">&nbsp;Event&nbsp;Storming</kbd>
+    <kbd><img src="icons/jira.svg" width="16" height="16" align="absmiddle" alt="Jira icon">&nbsp;Jira</kbd>
+    <kbd><img src="icons/slack.svg" width="16" height="16" align="absmiddle" alt="Slack icon">&nbsp;Slack</kbd>
+    <kbd><img src="icons/bitbucket.svg" width="16" height="16" align="absmiddle" alt="Bitbucket icon">&nbsp;Bitbucket</kbd>
+  </td></tr>
+</table>
