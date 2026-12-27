@@ -1,32 +1,28 @@
-# Juan Manuel Blanco
+# [![Juan Manuel Blanco, Frontend Software Engineer](images/juan-manuel-blanco.png)](https://jmbv.netlify.app/en/)
 
-**Frontend Software Engineer**<br>
-React & TypeScript · Barcelona,&nbsp;Spain
+**[Portfolio](https://jmbv.netlify.app/en/)** · **[Español](https://jmbv.netlify.app/es/)** · **[LinkedIn](https://www.linkedin.com/in/jmbv-dev/)** · **[Email](mailto:jmbv.dev@gmail.com)**
 
-[Portfolio&nbsp;in&nbsp;English](https://jmbv.netlify.app/en/) · [Portafolio&nbsp;en&nbsp;español](https://jmbv.netlify.app/es/)<br>
-[LinkedIn](https://www.linkedin.com/in/jmbv-dev/)&nbsp;·&nbsp;[Email](mailto:jmbv.dev@gmail.com)
-
-I build web applications with React and TypeScript. My work spans frontend architecture, design systems and automated testing. In my personal projects, I integrate AI models into web apps, from recognizing clothing in photos to turning dictated notes into editable records.
+I'm a frontend engineer based in Barcelona, Spain. I work with **React and TypeScript** on frontend architecture, design systems and automated testing. In my own projects, I explore how to run AI models locally.
 
 ## Personal projects
 
-### [Vesti.ai](https://jmbv.netlify.app/en/projects/vesti)
+### [![Vesti.ai wardrobe planner and outfit builder](images/vesti.jpg)](https://vesti-ai.netlify.app/)
 
-A wardrobe planner that identifies garments in photos and suggests outfits. I used ONNX Runtime Web to run computer vision models in the browser so photos stay on the device.
+Vesti.ai identifies clothes in photos and suggests outfits. I used **ONNX Runtime Web** to run the models in the browser so photos stay on the device.
 
-[Try Vesti](https://vesti-ai.netlify.app/)
+**[Try Vesti](https://vesti-ai.netlify.app/)** · [Vesti case study](https://jmbv.netlify.app/en/projects/vesti)
 
-### [Admisia.ai](https://jmbv.netlify.app/en/projects/admisia)
+### [![Admisia.ai admissions review dashboard](images/admisia.jpg)](https://admisia.netlify.app/)
 
-A prototype for reviewing draft admissions records against the original notes. The local version uses Whisper for transcription and Qwen for field extraction. The public demo uses fictional examples.
+Admisia.ai lets reviewers check draft admissions records against the original notes. The local prototype uses **Whisper** for transcription and **Qwen** to extract fields. The demo uses fictional records.
 
-[Try Admisia](https://admisia.netlify.app/)
+**[Try Admisia](https://admisia.netlify.app/)** · [Admisia case study](https://jmbv.netlify.app/en/projects/admisia)
 
-### [Honeymoon](https://jmbv.netlify.app/en/projects/honeymoon)
+### [![Honeymoon bilingual storefront](images/honeymoon.jpg)](https://honeymoon-shop.netlify.app/)
 
-A bilingual Next.js storefront with product variants, a persistent cart and a simulated checkout. I tested the shopping flow on desktop and mobile with Playwright.
+I built Honeymoon with **Next.js** and tested the shopping flow on mobile and desktop with **Playwright**. The store supports two languages, product variants, a persistent cart and a simulated checkout.
 
-[Browse the store](https://honeymoon-shop.netlify.app/) · [Source code](https://github.com/jmbvdev/honeymoon)
+**[Shop demo](https://honeymoon-shop.netlify.app/)** · [Case study](https://jmbv.netlify.app/en/projects/honeymoon) · [Code](https://github.com/jmbvdev/honeymoon)
 
 ## Selected professional work
 
