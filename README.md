@@ -1,4 +1,4 @@
-# [![Juan Manuel Blanco, Software Engineer](images/profile-compact.png)](https://jmbv.netlify.app/en/)
+# [![Juan Manuel Blanco, Software Engineer](images/profile-cobalt.jpg)](https://jmbv.netlify.app/en/)
 
 **[Portfolio](https://jmbv.netlify.app/en/)** · **[Español](https://jmbv.netlify.app/es/)** · **[LinkedIn](https://www.linkedin.com/in/jmbv-dev/)** · **[Email](mailto:jmbv.dev@gmail.com)**
 
