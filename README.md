@@ -6,7 +6,7 @@ I'm a software engineer based in Barcelona, Spain. I work with **React and TypeS
 
 ## Personal projects
 
-### [![Hoploop trip planner with four pixel art travelers](images/hoploop-compact.jpg)](https://hoploop.netlify.app/)
+### [![Hoploop trip planner with four pixel art travelers](images/hoploop-kyoto.jpg)](https://hoploop.netlify.app/)
 
 Hoploop turns your interests, time and budget into a walking itinerary. I built a map that switches between pixel art and **OpenStreetMap**, plus a travel journal you can export as an illustrated PDF right in the browser.
 
