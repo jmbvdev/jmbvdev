@@ -10,7 +10,7 @@ I'm a software engineer based in Barcelona, Spain. I work with **React and TypeS
 
 Hoploop turns your interests, time and budget into a walking itinerary. I built a map that switches between pixel art and **OpenStreetMap**, plus a travel journal you can export as an illustrated PDF right in the browser.
 
-**[Plan a trip with Hoploop](https://hoploop.netlify.app/)**
+**[Plan a trip with Hoploop](https://hoploop.netlify.app/)** · [Case study](https://jmbv.netlify.app/en/projects/hoploop) · [Code](https://github.com/jmbvdev/hoploop)
 
 ### [![Vesti.ai wardrobe planner and outfit builder](images/vesti-compact.jpg)](https://vesti-ai.netlify.app/)
 
