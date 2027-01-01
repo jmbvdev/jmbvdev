@@ -1,4 +1,4 @@
-# [![Juan Manuel Blanco, Software Engineer](images/juan-manuel-blanco-cobalt.png)](https://jmbv.netlify.app/en/)
+# [![Juan Manuel Blanco, Software Engineer](images/profile-compact.png)](https://jmbv.netlify.app/en/)
 
 **[Portfolio](https://jmbv.netlify.app/en/)** · **[Español](https://jmbv.netlify.app/es/)** · **[LinkedIn](https://www.linkedin.com/in/jmbv-dev/)** · **[Email](mailto:jmbv.dev@gmail.com)**
 
@@ -6,25 +6,25 @@ I'm a software engineer based in Barcelona, Spain. I work with **React and TypeS
 
 ## Personal projects
 
-### [![Hoploop trip planner with four pixel art travelers](images/hoploop.jpg)](https://hoploop.netlify.app/)
+### [![Hoploop trip planner with four pixel art travelers](images/hoploop-compact.jpg)](https://hoploop.netlify.app/)
 
 Hoploop turns your interests, time and budget into a walking itinerary. I built a map that switches between pixel art and **OpenStreetMap**, plus a travel journal you can export as an illustrated PDF right in the browser.
 
 **[Plan a trip with Hoploop](https://hoploop.netlify.app/)**
 
-### [![Vesti.ai wardrobe planner and outfit builder](images/vesti.jpg)](https://vesti-ai.netlify.app/)
+### [![Vesti.ai wardrobe planner and outfit builder](images/vesti-compact.jpg)](https://vesti-ai.netlify.app/)
 
 Vesti.ai identifies clothes in photos and suggests outfits. I used **ONNX Runtime Web** to run the models in the browser so photos stay on the device.
 
 **[Try Vesti](https://vesti-ai.netlify.app/)** · [Vesti case study](https://jmbv.netlify.app/en/projects/vesti)
 
-### [![Admisia.ai admissions review dashboard](images/admisia.jpg)](https://admisia.netlify.app/)
+### [![Admisia.ai admissions review dashboard](images/admisia-compact.jpg)](https://admisia.netlify.app/)
 
 Admisia.ai lets reviewers check draft admissions records against the original notes. The local prototype uses **Whisper** for transcription and **Qwen** to extract fields. The demo uses fictional records.
 
 **[Try Admisia](https://admisia.netlify.app/)** · [Admisia case study](https://jmbv.netlify.app/en/projects/admisia)
 
-### [![Honeymoon bilingual storefront](images/honeymoon.jpg)](https://honeymoon-shop.netlify.app/)
+### [![Honeymoon bilingual storefront](images/honeymoon-compact.jpg)](https://honeymoon-shop.netlify.app/)
 
 I built Honeymoon with **Next.js** and tested the shopping flow on mobile and desktop with **Playwright**. The store supports two languages, product variants, a persistent cart and a simulated checkout.
 
