@@ -1,10 +1,16 @@
-# [![Juan Manuel Blanco, Frontend Software Engineer](images/juan-manuel-blanco.png)](https://jmbv.netlify.app/en/)
+# [![Juan Manuel Blanco, Software Engineer](images/juan-manuel-blanco.png)](https://jmbv.netlify.app/en/)
 
 **[Portfolio](https://jmbv.netlify.app/en/)** · **[Español](https://jmbv.netlify.app/es/)** · **[LinkedIn](https://www.linkedin.com/in/jmbv-dev/)** · **[Email](mailto:jmbv.dev@gmail.com)**
 
-I'm a frontend engineer based in Barcelona, Spain. I work with **React and TypeScript** on frontend architecture, design systems and automated testing. In my own projects, I explore how to run AI models locally.
+I'm a software engineer based in Barcelona, Spain. I work with **React and TypeScript** on frontend architecture, design systems and automated testing. In my own projects, I explore how to run AI models locally.
 
 ## Personal projects
+
+### [![Hoploop trip planner with four pixel art travelers](images/hoploop.jpg)](https://hoploop.netlify.app/)
+
+Hoploop turns your interests, time and budget into a walking itinerary. I built a map that switches between pixel art and **OpenStreetMap**, plus a travel journal you can export as an illustrated PDF right in the browser.
+
+**[Plan a trip with Hoploop](https://hoploop.netlify.app/)**
 
 ### [![Vesti.ai wardrobe planner and outfit builder](images/vesti.jpg)](https://vesti-ai.netlify.app/)
 
