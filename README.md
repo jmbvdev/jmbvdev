@@ -12,6 +12,12 @@ Hoploop turns your interests, time and budget into a walking itinerary. I built 
 
 **[Plan a trip with Hoploop](https://hoploop.netlify.app/)** · [Case study](https://jmbv.netlify.app/en/projects/hoploop) · [Code](https://github.com/jmbvdev/hoploop)
 
+### [![SOMIURA tarot journal with an illustrated three-card spread](images/somiura-compact.jpg)](https://jmbvdev.github.io/somiura/)
+
+I built SOMIURA to look at difficult decisions from another angle. You can draw cards in the browser or use your own deck, then revisit the reading in a private journal. I used **Web Crypto** to encrypt entries before saving them in **IndexedDB**.
+
+**[Try SOMIURA](https://jmbvdev.github.io/somiura/)** · [Case study](https://jmbv.netlify.app/en/projects/somiura) · [Code](https://github.com/jmbvdev/somiura)
+
 ### [![Vesti.ai wardrobe planner and outfit builder](images/vesti-compact.jpg)](https://vesti-ai.netlify.app/)
 
 Vesti.ai identifies clothes in photos and suggests outfits. I used **ONNX Runtime Web** to run the models in the browser so photos stay on the device.
